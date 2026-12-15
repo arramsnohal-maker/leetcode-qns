@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/arramsnohal-maker/leetcode-qns/tree/master/0347-top-k-frequent-elements) |
 | [0881-boats-to-save-people](https://github.com/arramsnohal-maker/leetcode-qns/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/arramsnohal-maker/leetcode-qns/tree/master/0912-sort-an-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/arramsnohal-maker/leetcode-qns/tree/master/1992-find-all-groups-of-farmland) |
 ## Hash Table
 |  |
 | ------- |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/arramsnohal-maker/leetcode-qns/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/arramsnohal-maker/leetcode-qns/tree/master/0074-search-a-2d-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/arramsnohal-maker/leetcode-qns/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
@@ -149,4 +151,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/arramsnohal-maker/leetcode-qns/tree/master/0881-boats-to-save-people) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/arramsnohal-maker/leetcode-qns/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/arramsnohal-maker/leetcode-qns/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
